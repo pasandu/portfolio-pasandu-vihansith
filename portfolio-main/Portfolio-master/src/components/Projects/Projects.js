@@ -34,7 +34,7 @@ function Projects() {
             <ProjectCard
               imgPath={bitsOfCode}
               isBlog={false}
-              title="Vehicle Spare Partss Inventory Management System"
+              title="Vehicle Spare Part Inventory Management System"
               techStack="React.js · Node.js · Express.js · MongoDB · REST APIs"
               description="Developed a MERN-based inventory management system to manage spare parts, suppliers, and warranty claims with REST APIs and image upload functionality."
               ghLink="https://github.com/pasandu/Vehicle-spare-parts-inventory-management-system"
