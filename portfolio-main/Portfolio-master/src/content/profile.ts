@@ -18,7 +18,8 @@ export const person = {
     'Full-stack developer with a BSc (Hons) in Information Technology from SLIIT. Built a MERN web application for data centre operations at Bank of Ceylon, then spent a year in system operations keeping production servers available.',
 } as const;
 
-export const lookingFor = 'Open to full-stack and associate engineer roles';
+export const lookingFor =
+  'Available now for full-stack and associate engineer roles. Open to remote work and relocation.';
 
 export interface Job {
   title: string;
@@ -122,10 +123,16 @@ export interface Project {
   stack: string[];
   /** Path of the case study page, when there is one. */
   page?: string;
+  /** The code. The CV links here. */
+  repo: string;
   links: { label: string; href: string }[];
 }
 
 const beeRepo = 'https://github.com/ShehanGit/bee-hive-management-system';
+const mealRepo = 'https://github.com/pasandu/socialmedia-application';
+const partsRepo =
+  'https://github.com/ITP-Project-2023-Vehicle-spare-parts/Vehicle-spare-parts-inventory-management-system';
+const formRepo = 'https://github.com/pasandu/Form-Editor-Screen-using-React';
 
 export const projects: Project[] = [
   {
@@ -136,6 +143,7 @@ export const projects: Project[] = [
     role: 'I wrote this part of a four-person hive management project: the Flask service and the page that uses it.',
     stack: ['Python', 'Flask', 'TensorFlow Lite', 'React', 'TypeScript'],
     page: '/project/bee-health/',
+    repo: beeRepo,
     links: [
       {
         label: 'My commits on GitHub',
@@ -152,10 +160,11 @@ export const projects: Project[] = [
     role: 'I built the meal planning feature, from the database table to the React pages.',
     stack: ['Java', 'Spring Boot', 'MySQL', 'React'],
     page: '/project/meal-planner/',
+    repo: mealRepo,
     links: [
       {
         label: 'Code on GitHub',
-        href: 'https://github.com/pasandu/socialmedia-application',
+        href: mealRepo,
       },
     ],
   },
@@ -163,10 +172,11 @@ export const projects: Project[] = [
     slug: 'spare-parts',
     title: 'Vehicle spare parts inventory',
     summary:
-      'Keeps track of spare parts, suppliers and warranty claims, with image upload for parts.',
-    role: 'I built it on the MERN stack with REST APIs.',
+      'A team project that keeps track of spare parts, suppliers, orders and warranty claims.',
+    role: 'I wrote the warranty claims part: the REST API, the MongoDB model and the React pages to add, view, edit and delete claims.',
     stack: ['MongoDB', 'Express.js', 'React', 'Node.js'],
-    links: [],
+    repo: partsRepo,
+    links: [{ label: 'Full project on GitHub', href: partsRepo }],
   },
   {
     slug: 'form-editor',
@@ -175,10 +185,11 @@ export const projects: Project[] = [
       'Build a form from welcome screens, text inputs, dropdowns, checkboxes and radio buttons, and see each field as you edit it.',
     role: 'A solo front-end exercise.',
     stack: ['React', 'CSS'],
+    repo: formRepo,
     links: [
       {
         label: 'Code on GitHub',
-        href: 'https://github.com/pasandu/Form-Editor-Screen-using-React',
+        href: formRepo,
       },
     ],
   },

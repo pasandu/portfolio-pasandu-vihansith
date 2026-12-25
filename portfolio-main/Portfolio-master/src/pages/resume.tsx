@@ -9,6 +9,7 @@ import {
   alsoFamiliar,
   education,
   jobs,
+  lookingFor,
   person,
   projects,
   skills,
@@ -134,7 +135,9 @@ export default function Resume() {
           <Link href={person.github}>GitHub</Link>
           <Link href={`${SITE_URL}/`}>Portfolio</Link>
         </Box>
-        <Typography sx={{ marginTop: 1.5 }}>{person.summary}</Typography>
+        <Typography sx={{ marginTop: 1.5 }}>
+          {person.summary} {lookingFor}
+        </Typography>
 
         <Block title='Experience'>
           {jobs.map(job => (
@@ -171,14 +174,8 @@ export default function Resume() {
               sx={{ marginBottom: 1.5 }}
             >
               <Typography sx={{ fontWeight: 700 }}>
-                {project.page ? (
-                  <Link href={`${SITE_URL}${project.page}`}>
-                    {project.title}
-                  </Link>
-                ) : (
-                  project.title
-                )}{' '}
-                ({project.stack.join(', ')})
+                <Link href={project.repo}>{project.title}</Link> (
+                {project.stack.join(', ')})
               </Typography>
               <Typography>
                 {project.summary} {project.role}

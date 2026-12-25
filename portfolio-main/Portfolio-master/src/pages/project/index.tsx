@@ -11,7 +11,7 @@ export default function Projects() {
     <Layout>
       <Seo
         title='Projects by Pasandu Vihansith | React, Spring Boot, Flask, MERN'
-        description='Projects by Pasandu Vihansith: a bee health check with Flask and TensorFlow Lite, a Spring Boot meal planner, and a MERN spare parts inventory.'
+        description='Projects by Pasandu Vihansith: a bee health check with Flask and TensorFlow Lite, a Spring Boot meal planner, and warranty claims for a MERN spare parts system.'
         path='/project/'
         jsonLd={[
           generateBreadcrumbJsonLd([

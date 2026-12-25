@@ -68,7 +68,9 @@ export default function Home() {
                 View CV
               </Button>
             </Box>
-            <Typography sx={{ marginTop: 3, fontWeight: 600 }}>
+            <Typography
+              sx={{ marginTop: 3, fontWeight: 600, maxWidth: '44ch' }}
+            >
               {lookingFor}
             </Typography>
           </Box>

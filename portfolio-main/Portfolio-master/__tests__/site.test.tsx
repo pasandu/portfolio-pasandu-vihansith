@@ -41,6 +41,14 @@ test('project pages point at real routes', () => {
   expect(ROUTES).toEqual(expect.arrayContaining(pages));
 });
 
+test('the CV PDF links to the code of each project on it', () => {
+  const pdf = readFileSync(join(root, 'public', person.cv), 'latin1');
+  for (const { repo } of projects.slice(0, 3)) {
+    expect(pdf).toContain(`(${repo})`);
+  }
+  expect(pdf).not.toContain('vercel.app/project/');
+});
+
 test('structured data identifies the person and their profiles', () => {
   const { mainEntity } = generateProfilePageJsonLd();
   expect(mainEntity.name).toBe('Pasandu Vihansith');
